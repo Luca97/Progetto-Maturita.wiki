@@ -1,15 +1,14 @@
-#TITOLO:
-Zreael.
+# TITOLO:
+Zireael.
 
-#DESCRIZIONE:
-Zreael si divide in due parti:
--lato client.
+# DESCRIZIONE:
+Zireael tramite un'applicazione windows permette di ricavare lo spartito elaborando una registrazone audio di uno strumento musicale, di salvare la registrazione e lo spartito associato sia sul proprio computer che in una repository web.
+Inoltre Zireael dispone anche di una versione web che offre agli utenti registrati le stesse funzionalità dell'app in locale con la differenza che la registrazione audio viene elaborata da un server web. 
+  
 
-OBIETTIVO:
-Realizzare un'applicazione su piattaforma Android che consenta agli accompagnatori dei ragazzi e responsabili scolastici di effettuare una prenotazione presso la scuola ospitante.
+#OBIETTIVO:
+.
 
-DOCUMENTAZIONE COMMITTENTE:
-Documento fornito dalla referente per l'orientamento che descrive in modo più dettagliato l' obiettivo.
 
 DOCUMENTAZIONE GRUPPO:
 - Casi d'uso:
