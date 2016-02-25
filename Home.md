@@ -1,8 +1,9 @@
-TITOLO:
-Iscrizione Alunni.
+#TITOLO:
+Zreael.
 
-DESCRIZIONE:
-Presso la scuola Jean Monnet di Mariano Comense, in determinate date, i ragazzi di classe terza delle scuole medie inferiori possono assistere alle lezioni.
+#DESCRIZIONE:
+Zreael si divide in due parti:
+-lato client.
 
 OBIETTIVO:
 Realizzare un'applicazione su piattaforma Android che consenta agli accompagnatori dei ragazzi e responsabili scolastici di effettuare una prenotazione presso la scuola ospitante.
