@@ -7,7 +7,7 @@ Inoltre Zireael dispone anche di una versione web che offre agli utenti registra
   
 
 #OBIETTIVO:
-Creare un'applicazione windows e un sito internet che permettano di ricavare uno spartito da una traccia audio e di salvarle sia sul prorio PC (solo per l'app windows) che sul server web. 
+Creare un'applicazione windows e un sito internet che permettano di ricavare uno spartito da una traccia audio e di salvarle sul server web. 
 
 
 #DOCUMENTAZIONE GRUPPO:
