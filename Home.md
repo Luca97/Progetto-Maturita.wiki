@@ -2,7 +2,8 @@
 Zireael.
 
 # DESCRIZIONE:
-Zireael tramite un'applicazione windows permette di ricavare lo spartito elaborando una registrazone audio di uno strumento musicale, di salvare la registrazione e lo spartito associato sia sul proprio computer che in una repository web.                                                                                                                         Inoltre Zireael dispone anche di una versione web che offre agli utenti registrati le stesse funzionalità dell'app in locale con la differenza che la registrazione audio viene elaborata da un server web. 
+Zireael tramite un'applicazione windows permette di ricavare lo spartito elaborando una registrazone audio di uno strumento musicale, di salvare la registrazione e lo spartito associato sia sul proprio computer che in una repository web.                                                                                                                     
+Inoltre Zireael dispone anche di una versione web che offre agli utenti registrati le stesse funzionalità dell'app in locale con la differenza che la registrazione audio viene elaborata da un server web. 
   
 
 #OBIETTIVO:
